@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "octopost"
+version = "0.1.0"
+description = "One video, eight platforms, Chinese and global — dual-habitat multi-platform video publisher with MCP server for AI agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Petalworks" }]
+keywords = ["video-publishing", "cross-posting", "social-media-scheduler", "mcp", "ai-video", "bilibili", "xiaohongshu", "douyin"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.optional-dependencies]
+yaml = ["PyYAML"]
+
+[project.scripts]
+octopost = "octopost.cli:main"
+octopost-mcp = "octopost.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/huaban28/OctoPost"
+Repository = "https://github.com/huaban28/OctoPost"
+
+[tool.setuptools]
+packages = ["octopost"]

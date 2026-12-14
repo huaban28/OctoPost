@@ -14,7 +14,26 @@ Open source · self-hosted · free · AI-video native
 > **花钱生成的视频，不要浪费。**
 > **You paid to generate these videos. Don't waste them sitting in a folder.**
 
+**English** · [中文说明](README_ZH.md)
+
 </div>
+
+> [!NOTE]
+> **Honest status — what works today:** OctoPost v0.1 is a **planner +
+> MCP server**, not yet a one-click publisher. The manifest queue,
+> validation, rate-limit-spaced dry-run planning, per-platform publish
+> checklists, cost ledger and the MCP tools for AI agents all work and
+> are tested. The **executors** that actually click/upload (browser-fill
+> for X/YouTube/TikTok, API for Instagram/Facebook, fill-only form
+> drivers for Bilibili/Xiaohongshu/Douyin) are on the
+> [roadmap](#roadmap--路线图) — today you (or your agent, in your own
+> logged-in session) publish from the checklists OctoPost prepares.
+>
+> And one thing will never change: on Chinese platforms OctoPost is
+> **fill-only by design — a human clicks publish**. That is a safety
+> feature, not a missing feature. Automated submit clicks trigger
+> risk control; retries get accounts banned. We learned that the hard
+> way so the tool doesn't have to relearn it on your account.
 
 ---
 
@@ -57,7 +76,7 @@ platform is its own little war:
 | AI-video native (disclosure per platform, cost ledger) | ✅ | ❌ | ❌ | ❌ |
 | Rate-limit spacing built in (learned from real bans) | ✅ | 部分 | 部分 | 部分 |
 | Fill-only, human clicks publish on CN platforms | ✅ | — | — | ✅ |
-| Price | **Free, MIT** (hosted $9 target) | $29/mo hosted | paid tiers | Free |
+| Price | **Free, MIT** (hosted $19 target) | $29/mo hosted | paid tiers | Free |
 
 Postiz is great — for one habitat. 麦田 is great — for the other.
 OctoPost is for creators whose audience, like their films, crosses over.
@@ -117,8 +136,9 @@ failures included.
 Python 3.10+, standard library only. No install, no account, no card.
 
 ```sh
-git clone https://github.com/huaban28/octopost
-cd octopost
+git clone https://github.com/huaban28/OctoPost
+cd OctoPost
+pip install -e .          # optional: gives you `octopost` + `octopost-mcp` commands
 python3 -m octopost --queue examples/batch-8.json list
 python3 -m octopost --queue examples/batch-8.json plan --start 2026-12-15T09:00:00-08:00
 ```
@@ -221,7 +241,16 @@ MVP v0.1：清单队列、校验、间隔排期、适配器清单、给AI Agent�
 - [ ] Golden-window presets (Xiaohongshu Beijing 11:00–13:00 / 17:00–21:00)
 - [ ] Director Desk → OctoPost: generation finished, distribution queued
 - [ ] Analytics回流：which platform actually ran, per film, vs its cost
-- [ ] Hosted tier — **$9/mo**, undercutting the $29 habitat-locked tools
+- [ ] Hosted tier — **$19/mo**, undercutting the $29 habitat-locked tools
+
+## GitHub topics / 仓库标签
+
+Suggested repository topics (Settings → Topics):
+
+`video-publishing` `cross-posting` `social-media-scheduler` `mcp`
+`model-context-protocol` `ai-agents` `ai-video` `bilibili`
+`xiaohongshu` `douyin` `instagram` `youtube-shorts` `tiktok`
+`content-distribution` `open-source` `python`
 
 ## License
 
