@@ -1,0 +1,187 @@
+<div align="center">
+
+# OctoPost 双栖发布
+
+### One video. Eight platforms. Chinese *and* global — the $29/month tools can't do both.
+
+### 一条视频，八个平台。中文+海外双栖——月费$29的工具做不到。
+
+**Bilibili · Xiaohongshu · Douyin** 🇨🇳 &nbsp;+&nbsp; **Instagram · Facebook · X · YouTube · TikTok** 🌍
+
+Open source · self-hosted · free · AI-video native
+开源免费 · 自托管 · 为AI视频而生
+
+> **花钱生成的视频，不要浪费。**
+> **You paid to generate these videos. Don't waste them sitting in a folder.**
+
+</div>
+
+---
+
+## The problem / 痛点
+
+You generated a film. It cost real money — generation points, retries, the
+failed takes you paid for too. Now it has to go *everywhere*, and every
+platform is its own little war:
+
+- Post a second Bilibili video minutes after the first → **rate-limited**.
+- Click submit by automation on a Chinese platform → risk-control rejection.
+  Retry it → **account ban** (we learned this the hard way; appeal granted,
+  lesson kept).
+- Instagram scheduling → **403 "Content scheduling is not available for
+  this account."** 429 means stop everything.
+- Every platform wants a different title length, caption, cover, and a
+  different AI-disclosure switch — Bilibili's 含AI生成内容 checkbox,
+  YouTube's altered-content Yes, TikTok's AI label, plain caption text on X.
+- The hosted schedulers charge **~$29/month** and cover **zero** Chinese
+  platforms. The Chinese tools cover **zero** global ones. If your audience
+  lives on both sides, you are the integration layer. Manually. Eight times.
+
+生成一条片子花的是真金白银——积分、重跑、失败的版本都算钱。然后它得
+发到所有平台，而每个平台都是战场：B站连发第二条就限速；国内平台自动化
+点投稿触发风控、重试挨封号（我们真挨过，申诉回来，教训留下）；IG排期
+直接403；每个平台标题长度、文案、封面、AI声明开关全不一样。海外托管
+工具月费约$29且**一个中文平台都没有**，中文工具又**一个海外平台都没有**。
+观众在两边的人，只能自己当集成层，手动发八遍。
+
+**OctoPost is the thin scheduler that lives in both habitats.**
+**OctoPost就是那个双栖的薄调度层。**
+
+## How it compares / 对比
+
+| | OctoPost | Postiz | WoopSocial & co. | 麦田 |
+|---|---|---|---|---|
+| Bilibili / Xiaohongshu / Douyin | ✅ | ❌ | ❌ | ✅ |
+| Instagram / Facebook / X / YouTube / TikTok | ✅ | ✅ | ✅ | 部分 |
+| **Chinese + global in one queue** | ✅ | ❌ | ❌ | ❌ |
+| AI-video native (disclosure per platform, cost ledger) | ✅ | ❌ | ❌ | ❌ |
+| Rate-limit spacing built in (learned from real bans) | ✅ | 部分 | 部分 | 部分 |
+| Fill-only, human clicks publish on CN platforms | ✅ | — | — | ✅ |
+| Price | **Free, MIT** (hosted $9 target) | $29/mo hosted | paid tiers | Free |
+
+Postiz is great — for one habitat. 麦田 is great — for the other.
+OctoPost is for creators whose audience, like their films, crosses over.
+
+## Born from a real batch / 真实故事
+
+This isn't a weekend idea. It's the tool we needed on the morning we had
+**eight finished AI short films** — 1,110 generation points of them,
+including two expensive failures (a one-sentence prompt that burned 270
+points; a story summarized into women carrying sausage baskets, another
+270) — and a simple rule: *we spent the money creating these videos,
+don't waste them.*
+
+So film #1 went to Bilibili, Instagram, X, YouTube and Facebook in one
+morning. Film #2 hit Bilibili's rate limit. Instagram refused scheduling
+with a 403. Every platform needed its own caption, cover and AI checkbox.
+OctoPost is that morning, turned into software: one manifest, spaced
+slots that respect each platform's limits, disclosure handled per
+platform, and a ledger that tells you what each usable second cost —
+failures included.
+
+这不是周末拍脑袋的想法。某个早上我们手里有**8条做完的AI短片**——
+1,110个生成积分，含两次昂贵的失败（一句话提示词烧掉270分；故事被概括
+成提篮子散步，又270分）——和一条简单规矩：*花钱做的视频，不要浪费。*
+第1条一上午发了B站/IG/X/YouTube/Facebook；第2条撞上B站限速；IG排期
+403拒绝；每个平台文案、封面、AI声明各搞一套。OctoPost就是把那个早上
+做成软件：一个清单、尊重各平台限速的间隔排期、逐平台AI声明、还有一本
+账——每秒可用画面花了多少钱，失败也算。
+
+## What it does / 功能
+
+- 📋 **One manifest, eight platforms** — video, cover, per-platform
+  titles/captions, AI disclosure, cost. JSON (no dependencies) or YAML.
+  一个清单管八个平台。
+- ⏱️ **Spacing is the product** — global gap + per-platform minimum
+  interval + daily cap, tuned from real rate limits and one real ban.
+  `plan` is always a dry run you read before anything goes out.
+  间隔排期就是产品本身——限速和封号换来的参数。
+- 🤖 **AI-disclosure native** — required in the manifest; each adapter
+  knows its platform's mechanism, and `validate` flags captions that
+  never say AI生成 where the caption *is* the disclosure.
+  AI声明原生：逐平台开关，校验兜底。
+- 💸 **Generation-cost ledger** — money and/or points + usable seconds →
+  cost per usable second, failures included. Know if a film paid for
+  itself. 生成成本账本：失败也入账。
+- ✋ **Fill-only where it matters** — Bilibili / Xiaohongshu / Douyin are
+  fill-only: OctoPost prepares everything, **a human clicks publish**.
+  No rule-bypassing, no risk-control roulette.
+  国内平台只填表，人点发布——不跟风控赌。
+- 🧾 **Publish checklists** — `prepare` emits the verified step list per
+  platform (the traps included: MIME-dropping uploaders, paste that
+  doesn't register, golden posting windows).
+  逐平台发布清单，踩过的坑都写在里面。
+
+## Quickstart / 快速开始
+
+Python 3.10+, standard library only. No install, no account, no card.
+
+```sh
+git clone https://github.com/huaban28/octopost
+cd octopost
+python3 -m octopost --queue examples/batch-8.json list
+python3 -m octopost --queue examples/batch-8.json plan --start 2026-12-15T09:00:00-08:00
+```
+
+Real output from our own 8-film batch:
+
+```text
+01-bingmeishi     双人份冰美式：她每年只点一杯双人份        platforms=bilibili,instagram,facebook,x,youtube cost=180pts
+04-time-rift      时间裂缝：永恒的一秒，还是流动的一生        platforms=bilibili,instagram,facebook,x,youtube cost=270pts
+05-xueye-failed   雪夜护镖（失败版）：一句话提示词坑了270分    platforms=bilibili,instagram,facebook,x,youtube cost=270pts
+...
+ledger: 1110.0 points, 365.0 usable seconds, 3.041 pts/usable-sec
+
+2026-12-15T09:00:00-08:00  bilibili   01-bingmeishi  [fill-only HUMAN-CLICK] 双人份冰美式…
+2026-12-15T09:30:00-08:00  instagram  01-bingmeishi  [api]     双人份冰美式…
+2026-12-15T10:30:00-08:00  x          01-bingmeishi  [browser] 双人份冰美式…
+2026-12-15T12:00:00-08:00  bilibili   02-huanxihuanhao [fill-only HUMAN-CLICK] 还没洗好…
+```
+
+Add your own film in one command:
+
+```sh
+python3 -m octopost --queue queue.json add \
+  --video videos/my-film.mp4 --cover videos/my-film-cover.jpg \
+  --title "我的短片" --platforms bilibili,instagram,x,youtube \
+  --ai-generated --caption "AI生成短片 #AI短片" \
+  --cost-points 270 --usable-seconds 45
+python3 -m octopost --queue queue.json validate
+python3 -m octopost --queue queue.json plan --spacing-minutes 30
+python3 -m octopost adapters
+```
+
+Schema: [docs/manifest.md](docs/manifest.md) ·
+Platform guardrails & incident notes: [docs/platforms.md](docs/platforms.md)
+
+## Status / 状态
+
+**MVP v0.1** — manifest queue, validation, spaced dry-run planning,
+adapter checklists (10/10 tests). Adapters emit verified checklists for a
+human or an agent in the owner's own session/API. OctoPost does not
+bypass any platform's rules, rate limits, or risk controls — it is
+designed around them.
+
+MVP v0.1：清单队列、校验、间隔排期、适配器清单（10/10测试通过）。
+不绕过任何平台规则/限速/风控——它是绕着它们设计的。
+
+## Roadmap / 路线图
+
+- [ ] Browser-fill executors for X / YouTube / TikTok (owner's session)
+- [ ] API executors for Instagram / Facebook where the account allows
+- [ ] Fill-only form drivers for Bilibili / Xiaohongshu / Douyin
+- [ ] Per-platform caption rewriting (B站长标题 / X短句 / 小红书干货体)
+- [ ] Cover multi-size crops (9:16 / 4:5 / 16:9) from one still
+- [ ] Golden-window presets (Xiaohongshu Beijing 11:00–13:00 / 17:00–21:00)
+- [ ] Director Desk → OctoPost: generation finished, distribution queued
+- [ ] Analytics回流：which platform actually ran, per film, vs its cost
+- [ ] Hosted tier — **$9/mo**, undercutting the $29 habitat-locked tools
+
+## License
+
+MIT — see [LICENSE](LICENSE). Built by **Petalworks**, by a creator who
+got rate-limited, 403'd, and banned once, and wrote it all down so the
+tool remembers.
+
+由Petalworks打造——作者被限速过、被403过、被封过一次，全写进工具里，
+让它替你记住。
