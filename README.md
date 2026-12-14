@@ -154,15 +154,61 @@ python3 -m octopost adapters
 Schema: [docs/manifest.md](docs/manifest.md) ·
 Platform guardrails & incident notes: [docs/platforms.md](docs/platforms.md)
 
+## For AI agents (MCP) / 给AI Agent用
+
+OctoPost ships an [MCP](https://modelcontextprotocol.io) server, so the
+agent that just generated your film can queue it for distribution in the
+same breath — no shelling out, no copy-pasting titles into eight forms.
+Standard library only, stdio transport, same guardrails as the CLI:
+`plan` is a dry run, nothing publishes itself, and Bilibili /
+Xiaohongshu / Douyin stay fill-only with a human clicking publish.
+
+生成视频的Agent顺手就能把片子排进分发队列——不用切终端，不用把标题
+往八个表单里粘。纯标准库，stdio传输，规矩和CLI一样：排期是dry run，
+什么都不会自己发出去，国内平台只填表、人点发布。
+
+| Tool | What the agent does with it |
+|---|---|
+| `octopost_add` | Queue a finished film (platforms, cover, AI flag, generation cost) |
+| `octopost_list` | See the queue + cost ledger |
+| `octopost_validate` | AI disclosure, title/caption limits, cover requirements |
+| `octopost_plan` | Rate-limit-spaced dry-run schedule, human-click slots flagged |
+| `octopost_prepare` | Per-platform publish checklist, traps included |
+| `octopost_adapters` | Platform modes, guards, disclosure mechanisms |
+
+Register it with any MCP client (Claude Code, Cursor, …):
+
+```json
+{
+  "mcpServers": {
+    "octopost": {
+      "command": "python3",
+      "args": ["-m", "octopost.mcp_server", "--queue", "/path/to/queue.json"],
+      "env": { "PYTHONPATH": "/path/to/octopost" }
+    }
+  }
+}
+```
+
+Then the whole loop is one conversation: *"I generated a 45s film, 270
+points, queue it for Bilibili/IG/X/YouTube and show me the plan"* — the
+agent adds, validates, plans around each platform's rate limits, and
+hands you the checklists. You click publish where a human should.
+
+一句话闭环：「刚生成一条45秒的片子，270分，排上B站/IG/X/YouTube，
+给我看排期」——Agent入队、校验、避开各平台限速排好、把清单递给你。
+该人点的发布，还是人点。
+
 ## Status / 状态
 
 **MVP v0.1** — manifest queue, validation, spaced dry-run planning,
-adapter checklists (10/10 tests). Adapters emit verified checklists for a
+adapter checklists, MCP server for AI agents (15/15 tests). Adapters emit verified checklists for a
 human or an agent in the owner's own session/API. OctoPost does not
 bypass any platform's rules, rate limits, or risk controls — it is
 designed around them.
 
-MVP v0.1：清单队列、校验、间隔排期、适配器清单（10/10测试通过）。
+MVP v0.1：清单队列、校验、间隔排期、适配器清单、给AI Agent的MCP
+服务（15/15测试通过）。
 不绕过任何平台规则/限速/风控——它是绕着它们设计的。
 
 ## Roadmap / 路线图
