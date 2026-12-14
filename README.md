@@ -174,6 +174,33 @@ python3 -m octopost adapters
 Schema: [docs/manifest.md](docs/manifest.md) ·
 Platform guardrails & incident notes: [docs/platforms.md](docs/platforms.md)
 
+## Publish tracking / 发布追踪
+
+Eight films x eight platforms is 64 cells of "did that one go out yet?"
+OctoPost keeps an append-only JSONL ledger (`publish-log.jsonl`): one
+record per publish event — video, platform, status
+(`planned`/`filled`/`published`/`processing`/`failed`), timestamp, URL,
+optional views/likes. A status change is a new record, never an edit;
+the latest record per (video, platform) is the current truth.
+
+```sh
+python3 -m octopost track 01-bingmeishi bilibili published \
+  --url https://www.bilibili.com/video/BV1mCUFzXEJo/
+python3 -m octopost track 02-huanxihuanhao bilibili filled --note rate-limited
+python3 -m octopost --queue examples/batch-8.json \
+  --log examples/publish-log.jsonl status   # video x platform matrix
+python3 -m octopost --queue examples/batch-8.json \
+  --log examples/publish-log.jsonl report   # matrix + counts + URLs
+python3 -m octopost --queue examples/batch-8.json \
+  --log examples/publish-log.jsonl dashboard  # pretty dashboard.html, click a cell
+```
+
+The seeded example is real: film #1 published to Bilibili, Instagram, X
+and YouTube on 2026-12-14 (Facebook still processing), film #2 filled
+on Bilibili and stopped by the rate limit — exactly the state the
+matrix exists to make visible. Agents record and query the same ledger
+via the `octopost_track` / `octopost_status` MCP tools.
+
 ## For AI agents (MCP) / 给AI Agent用
 
 OctoPost ships an [MCP](https://modelcontextprotocol.io) server, so the
@@ -195,6 +222,8 @@ Xiaohongshu / Douyin stay fill-only with a human clicking publish.
 | `octopost_plan` | Rate-limit-spaced dry-run schedule, human-click slots flagged |
 | `octopost_prepare` | Per-platform publish checklist, traps included |
 | `octopost_adapters` | Platform modes, guards, disclosure mechanisms |
+| `octopost_track` | Append a publish event (status, URL, views/likes) to the ledger |
+| `octopost_status` | Video x platform matrix + counts: what is live where |
 
 Register it with any MCP client (Claude Code, Cursor, …):
 
@@ -222,13 +251,13 @@ hands you the checklists. You click publish where a human should.
 ## Status / 状态
 
 **MVP v0.1** — manifest queue, validation, spaced dry-run planning,
-adapter checklists, MCP server for AI agents (15/15 tests). Adapters emit verified checklists for a
+adapter checklists, MCP server for AI agents (19/19 tests). Adapters emit verified checklists for a
 human or an agent in the owner's own session/API. OctoPost does not
 bypass any platform's rules, rate limits, or risk controls — it is
 designed around them.
 
 MVP v0.1：清单队列、校验、间隔排期、适配器清单、给AI Agent的MCP
-服务（15/15测试通过）。
+服务（19/19测试通过）。
 不绕过任何平台规则/限速/风控——它是绕着它们设计的。
 
 ## Roadmap / 路线图
