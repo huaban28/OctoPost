@@ -130,7 +130,8 @@ python3 -m octopost adapters
 ```
 
 清单格式：[docs/manifest.md](docs/manifest.md) ·
-平台护栏与事故记录：[docs/platforms.md](docs/platforms.md)
+平台护栏与事故记录：[docs/platforms.md](docs/platforms.md) ·
+安全与隐私（本地优先、Token 管理、威胁模型）：[docs/security.md](docs/security.md)
 
 ## 给AI Agent用（MCP）
 
@@ -171,7 +172,7 @@ dry run，什么都不会自己发出去，国内平台只填表、人点发布�
 ## 状态
 
 **MVP v0.1**——清单队列、校验、间隔排期（dry run）、适配器清单、
-给AI Agent的MCP服务（15/15测试通过）。适配器输出验证过的清单，
+给AI Agent的MCP服务（19/19测试通过）。适配器输出验证过的清单，
 供人或Agent在账号主自己的会话/API里执行。OctoPost不绕过任何平台
 规则、限速或风控——它是绕着它们设计的。
 

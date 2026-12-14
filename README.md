@@ -172,7 +172,9 @@ python3 -m octopost adapters
 ```
 
 Schema: [docs/manifest.md](docs/manifest.md) ·
-Platform guardrails & incident notes: [docs/platforms.md](docs/platforms.md)
+Platform guardrails & incident notes: [docs/platforms.md](docs/platforms.md) ·
+Security & privacy (local-first, token handling, threat model):
+[docs/security.md](docs/security.md)
 
 ## Publish tracking / 发布追踪
 
