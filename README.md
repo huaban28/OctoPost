@@ -291,3 +291,8 @@ tool remembers.
 
 由Petalworks打造——作者被限速过、被403过、被封过一次，全写进工具里，
 让它替你记住。
+
+
+## Waitlist
+
+Want launch/update news? [Join the waitlist](https://petalworks.pages.dev/waitlist/?product=octopost&source=github-octopost) — one welcome email, then only real news. No spam, unsubscribe anytime.

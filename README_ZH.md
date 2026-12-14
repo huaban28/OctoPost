@@ -201,3 +201,8 @@ dry run，什么都不会自己发出去，国内平台只填表、人点发布�
 
 MIT——见 [LICENSE](LICENSE)。由 **Petalworks** 打造：作者被限速过、
 被403过、被封过一次，全写进工具里，让它替你记住。
+
+
+## 候补名单
+
+想收到上线/更新消息？[加入候补名单](https://petalworks.pages.dev/waitlist/?product=octopost&source=github-octopost)——一封欢迎邮件，之后只发真实消息，不群发，可随时退订。
