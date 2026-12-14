@@ -1,0 +1,285 @@
+{
+  "name": "batch-8 sample queue",
+  "items": [
+    {
+      "id": "01-bingmeishi",
+      "video": "videos/01-bingmeishi.mp4",
+      "cover": "videos/01-bingmeishi-cover.jpg",
+      "title": "双人份冰美式：她每年只点一杯双人份",
+      "description": "她每年只点一杯双人份，却只有一根吸管。原来双人份，从不是等他，是分给孤单的人。",
+      "captions": {
+        "bilibili": "她每年只点一杯双人份，却只有一根吸管。原来双人份，从不是等他，是分给孤单的人。AI生成短片 #AI短片 #独立开发",
+        "instagram": "她每年只点一杯双人份，却只有一根吸管。原来双人份，从不是等他，是分给孤单的人。AI生成短片 #AI短片 #独立开发",
+        "facebook": "她每年只点一杯双人份，却只有一根吸管。原来双人份，从不是等他，是分给孤单的人。AI生成短片 #AI短片 #独立开发",
+        "x": "她每年只点一杯双人份，却只有一根吸管。原来双人份，从不是等他，是分给孤单的人。AI生成短片 #AI短片 #独立开发",
+        "youtube": "她每年只点一杯双人份，却只有一根吸管。原来双人份，从不是等他，是分给孤单的人。AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": 180,
+        "usable_seconds": 30,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    },
+    {
+      "id": "02-huanxihuanhao",
+      "video": "videos/02-huanxihuanhao.mp4",
+      "cover": "videos/02-huanxihuanhao-cover.jpg",
+      "title": "还没洗好：30年前的照片，老板说还没洗好",
+      "description": "30年前的照片，老板说还没洗好。换作你，会等30年，还是早点开口？",
+      "captions": {
+        "bilibili": "30年前的照片，老板说还没洗好。换作你，会等30年，还是早点开口？AI生成短片 #AI短片 #独立开发",
+        "instagram": "30年前的照片，老板说还没洗好。换作你，会等30年，还是早点开口？AI生成短片 #AI短片 #独立开发",
+        "facebook": "30年前的照片，老板说还没洗好。换作你，会等30年，还是早点开口？AI生成短片 #AI短片 #独立开发",
+        "x": "30年前的照片，老板说还没洗好。换作你，会等30年，还是早点开口？AI生成短片 #AI短片 #独立开发",
+        "youtube": "30年前的照片，老板说还没洗好。换作你，会等30年，还是早点开口？AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": null,
+        "usable_seconds": 60,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    },
+    {
+      "id": "03-huanchengpiao",
+      "video": "videos/03-huanchengpiao.mp4",
+      "cover": "videos/03-huanchengpiao-cover.jpg",
+      "title": "换乘票：能换掉一个选择，你换吗",
+      "description": "能换掉一个选择，你换吗？取舍让收获独一无二。",
+      "captions": {
+        "bilibili": "能换掉一个选择，你换吗？取舍让收获独一无二。AI生成短片 #AI短片 #独立开发",
+        "instagram": "能换掉一个选择，你换吗？取舍让收获独一无二。AI生成短片 #AI短片 #独立开发",
+        "facebook": "能换掉一个选择，你换吗？取舍让收获独一无二。AI生成短片 #AI短片 #独立开发",
+        "x": "能换掉一个选择，你换吗？取舍让收获独一无二。AI生成短片 #AI短片 #独立开发",
+        "youtube": "能换掉一个选择，你换吗？取舍让收获独一无二。AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": null,
+        "usable_seconds": 60,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    },
+    {
+      "id": "04-time-rift",
+      "video": "videos/04-time-rift.mp4",
+      "cover": "videos/04-time-rift-cover.jpg",
+      "title": "时间裂缝：永恒的一秒，还是流动的一生",
+      "description": "永恒的一秒，还是流动的一生？",
+      "captions": {
+        "bilibili": "永恒的一秒，还是流动的一生？AI生成短片 #AI短片 #独立开发",
+        "instagram": "永恒的一秒，还是流动的一生？AI生成短片 #AI短片 #独立开发",
+        "facebook": "永恒的一秒，还是流动的一生？AI生成短片 #AI短片 #独立开发",
+        "x": "永恒的一秒，还是流动的一生？AI生成短片 #AI短片 #独立开发",
+        "youtube": "永恒的一秒，还是流动的一生？AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": 270,
+        "usable_seconds": 45,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    },
+    {
+      "id": "05-xueye-failed",
+      "video": "videos/05-xueye-failed.mp4",
+      "cover": "videos/05-xueye-failed-cover.jpg",
+      "title": "雪夜护镖（失败版）：一句话提示词坑了270分",
+      "description": "一句话提示词坑了270分，失败版也发出来当证据。",
+      "captions": {
+        "bilibili": "一句话提示词坑了270分，失败版也发出来当证据。AI生成短片 #AI短片 #独立开发",
+        "instagram": "一句话提示词坑了270分，失败版也发出来当证据。AI生成短片 #AI短片 #独立开发",
+        "facebook": "一句话提示词坑了270分，失败版也发出来当证据。AI生成短片 #AI短片 #独立开发",
+        "x": "一句话提示词坑了270分，失败版也发出来当证据。AI生成短片 #AI短片 #独立开发",
+        "youtube": "一句话提示词坑了270分，失败版也发出来当证据。AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": 270,
+        "usable_seconds": 45,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    },
+    {
+      "id": "06-yuechi-failed",
+      "video": "videos/06-yuechi-failed.mp4",
+      "cover": "videos/06-yuechi-failed-cover.jpg",
+      "title": "烤香肠失败版：Muse把故事概括成了提篮子散步",
+      "description": "故事被概括成提篮子散步，失败版存档。",
+      "captions": {
+        "bilibili": "故事被概括成提篮子散步，失败版存档。AI生成短片 #AI短片 #独立开发",
+        "instagram": "故事被概括成提篮子散步，失败版存档。AI生成短片 #AI短片 #独立开发",
+        "facebook": "故事被概括成提篮子散步，失败版存档。AI生成短片 #AI短片 #独立开发",
+        "x": "故事被概括成提篮子散步，失败版存档。AI生成短片 #AI短片 #独立开发",
+        "youtube": "故事被概括成提篮子散步，失败版存档。AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": 270,
+        "usable_seconds": 45,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    },
+    {
+      "id": "07-yuechi-segments",
+      "video": "videos/07-yuechi-segments.mp4",
+      "cover": "videos/07-yuechi-segments-cover.jpg",
+      "title": "烤香肠分段版：四段120分，暴雨护肠",
+      "description": "四段分开生成，暴雨护肠。",
+      "captions": {
+        "bilibili": "四段分开生成，暴雨护肠。AI生成短片 #AI短片 #独立开发",
+        "instagram": "四段分开生成，暴雨护肠。AI生成短片 #AI短片 #独立开发",
+        "facebook": "四段分开生成，暴雨护肠。AI生成短片 #AI短片 #独立开发",
+        "x": "四段分开生成，暴雨护肠。AI生成短片 #AI短片 #独立开发",
+        "youtube": "四段分开生成，暴雨护肠。AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": 120,
+        "usable_seconds": 20,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    },
+    {
+      "id": "08-yuechi-director60",
+      "video": "videos/08-yuechi-director60.mp4",
+      "cover": "videos/08-yuechi-director60-cover.jpg",
+      "title": "烤香肠导演台60秒版",
+      "description": "导演台分镜素材逐镜生成，60秒版。",
+      "captions": {
+        "bilibili": "导演台分镜素材逐镜生成，60秒版。AI生成短片 #AI短片 #独立开发",
+        "instagram": "导演台分镜素材逐镜生成，60秒版。AI生成短片 #AI短片 #独立开发",
+        "facebook": "导演台分镜素材逐镜生成，60秒版。AI生成短片 #AI短片 #独立开发",
+        "x": "导演台分镜素材逐镜生成，60秒版。AI生成短片 #AI短片 #独立开发",
+        "youtube": "导演台分镜素材逐镜生成，60秒版。AI生成短片 #AI短片 #独立开发 #Shorts"
+      },
+      "platforms": [
+        "bilibili",
+        "instagram",
+        "facebook",
+        "x",
+        "youtube"
+      ],
+      "ai_disclosure": {
+        "is_ai_generated": true
+      },
+      "cost": {
+        "amount": null,
+        "currency": "CNY",
+        "points": null,
+        "usable_seconds": 60,
+        "note": "generation points where known; null = not metered in points"
+      },
+      "schedule": {
+        "earliest": null
+      },
+      "status": {}
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# YAML manifests need PyYAML; JSON works with the standard library alone.
+name: one-film example
+items:
+  - id: 01-bingmeishi
+    video: videos/01-bingmeishi.mp4
+    cover: videos/01-bingmeishi-cover.jpg
+    title: 双人份冰美式：她每年只点一杯双人份
+    description: 她每年只点一杯双人份，却只有一根吸管。
+    captions:
+      bilibili: 她每年只点一杯双人份，却只有一根吸管。AI生成短片 #AI短片
+      x: 双人份冰美式。AI生成短片 #AI短片
+    platforms: [bilibili, instagram, x, youtube]
+    ai_disclosure:
+      is_ai_generated: true
+    cost:
+      amount: null
+      currency: CNY
+      points: 180
+      usable_seconds: 30
+      note: six 5s generations
+    schedule:
+      earliest: null
+    status: {}
