@@ -272,7 +272,7 @@ MVP v0.1：清单队列、校验、间隔排期、适配器清单、给AI Agent�
 - [ ] Golden-window presets (Xiaohongshu Beijing 11:00–13:00 / 17:00–21:00)
 - [ ] Director Desk → OctoPost: generation finished, distribution queued
 - [ ] Analytics回流：which platform actually ran, per film, vs its cost
-- [ ] Hosted tier — **$19/mo**, undercutting the $29 habitat-locked tools
+- [ ] Hosted Pro — **$19/mo or $190/yr**; Agency $49/mo, undercutting the $29 habitat-locked tools
 
 ## GitHub topics / 仓库标签
 
